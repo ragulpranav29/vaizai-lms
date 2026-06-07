@@ -1,0 +1,11 @@
+{"level":"info","message":"Connecting to MongoDB database...","service":"smart-lms","timestamp":"2026-06-02 12:58:29"}
+{"level":"warn","message":"Stripe Secret Key is unconfigured or mock. Payment processing will run in simulated development mode.","service":"smart-lms","timestamp":"2026-06-02 12:58:32"}
+{"level":"warn","message":"OpenAI API Key is unconfigured or mock. AI Doubt Assistant will run in simulated development mode.","service":"smart-lms","timestamp":"2026-06-02 12:58:32"}
+{"level":"info","message":"Server running in development mode on port 5000","service":"smart-lms","timestamp":"2026-06-02 12:58:33"}
+{"level":"error","message":"Redis Client Error: connect ECONNREFUSED 127.0.0.1:6379","service":"smart-lms","timestamp":"2026-06-02 12:58:33"}
+{"level":"warn","message":"Redis connection retry attempt 1 in 100ms","service":"smart-lms","timestamp":"2026-06-02 12:58:33"}
+{"level":"warn","message":"Redis connection retry attempt 2 in 200ms","service":"smart-lms","timestamp":"2026-06-02 12:58:33"}
+{"level":"warn","message":"Redis connection retry attempt 3 in 300ms","service":"smart-lms","timestamp":"2026-06-02 12:58:33"}
+{"level":"warn","message":"Redis unavailable after 3 attempts. BullMQ queues & workers are disabled in this session. Install Redis or set REDIS_URL to a live instance to enable background job processing.","service":"smart-lms","timestamp":"2026-06-02 12:58:33"}
+{"level":"warn","message":"Redis is not reachable — BullMQ workers are disabled. Background jobs (emails, certificates, plagiarism checks) will be skipped until Redis is available.","service":"smart-lms","timestamp":"2026-06-02 12:58:33"}
+{"level":"warn","message":"MongoDB Disconnected.","service":"smart-lms","timestamp":"2026-06-02 12:58:38"}

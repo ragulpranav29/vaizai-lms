@@ -1,0 +1,15 @@
+node_modules
+npm-debug.log
+.env
+.env.local
+uploads
+logs
+coverage
+.nyc_output
+dist
+*.test.js
+*.spec.js
+.git
+.gitignore
+README.md
+docker-compose*.yml

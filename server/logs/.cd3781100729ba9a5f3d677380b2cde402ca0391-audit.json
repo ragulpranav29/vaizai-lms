@@ -1,0 +1,30 @@
+{
+    "keep": {
+        "days": true,
+        "amount": 14
+    },
+    "auditLog": "C:\\Users\\ragul\\OneDrive\\Documents\\lms\\server\\logs\\.cd3781100729ba9a5f3d677380b2cde402ca0391-audit.json",
+    "files": [
+        {
+            "date": 1780296904797,
+            "name": "C:\\Users\\ragul\\OneDrive\\Documents\\lms\\server\\logs\\error-2026-06-01.log",
+            "hash": "7f08dc905b1e90f7831bcbd7db405f924d784d031adecac9cea400ce5dab1136"
+        },
+        {
+            "date": 1780385309718,
+            "name": "C:\\Users\\ragul\\OneDrive\\Documents\\lms\\server\\logs\\error-2026-06-02.log",
+            "hash": "10c6e886b90bb524aa51b8618ca7bce2307109a63983d5b3f7cd8895d3c53a71"
+        },
+        {
+            "date": 1780643149566,
+            "name": "C:\\Users\\ragul\\OneDrive\\Documents\\lms\\server\\logs\\error-2026-06-05.log",
+            "hash": "3283672f693fab2f34f398cba362fe7862ceb3ced730ff63b9484bb89f081092"
+        },
+        {
+            "date": 1780734466544,
+            "name": "C:\\Users\\ragul\\OneDrive\\Documents\\lms\\server\\logs\\error-2026-06-06.log",
+            "hash": "231f9919de8a18f4028230c8fade4116003e0aebb4a9ee90307f7398a88e0b00"
+        }
+    ],
+    "hashType": "sha256"
+}
